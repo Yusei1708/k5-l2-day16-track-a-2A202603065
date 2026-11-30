@@ -1,0 +1,16 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large datasets, model weights, and raw image caches (never push raw non-shareable images)
+.cache/
+cache/
+coco2017/
+*.zip
+*.pt
+*.pth
+*.onnx
+*.npy
+track_a_outputs.zip
