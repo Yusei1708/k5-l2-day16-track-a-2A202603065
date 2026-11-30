@@ -1,0 +1,10 @@
+# Extra packages needed on Google Colab / Kaggle (keeps preinstalled CUDA PyTorch intact)
+ultralytics>=8.3.0
+open-clip-torch>=2.24.0
+scikit-learn>=1.4.0
+scipy>=1.11.0
+pillow>=10.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+tqdm>=4.66.0
+nbformat>=5.9.0
