@@ -9,8 +9,6 @@ import pickle
 import random
 from typing import Any, Dict, List
 
-import numpy as np
-
 from config import (
     ARTIFACTS_DIR,
     BASELINE_SEED,
@@ -21,7 +19,6 @@ from config import (
     get_cache_dir,
 )
 from metrics import fisher_exact_two_sided, hash_selection_list, wilson_ci
-from scoring import SAHI_FEATURE_KEYS, score_stage1, score_stage2
 
 
 def main() -> None:
@@ -54,6 +51,9 @@ def main() -> None:
 
     cache_dir = get_cache_dir()
     if not args.verify_lock_only and (cache_dir / "clip_val2017_aligned.npy").exists():
+        import numpy as np
+        from scoring import SAHI_FEATURE_KEYS, score_stage1, score_stage2
+
         # Full deterministic recomputation from cached features + frozen dev_scorer.pkl
         with open(DATA_MANIFEST_PATH, "r", encoding="utf-8") as fh:
             manifest_rows = list(csv.DictReader(fh))

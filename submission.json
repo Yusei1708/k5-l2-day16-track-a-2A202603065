@@ -1,22 +1,22 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "2A202603065",
   "track": "A",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "coco-val2017-pool-v1",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
-      "seed": null
+      "name": "Lấy mẫu ngẫu nhiên đồng đều trên kho ứng viên pool",
+      "seed": 16
     },
     "proposed": {
-      "name": "",
+      "name": "Khai thác lỗi 2 tầng (CLIP ViT-B-32 + Sub-threshold YOLOv8n -> SAHI 2x2 Self-Consistency Reranking)",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": null,
-    "target_failure": ""
+    "split_rule": "Gom cụm ảnh cùng cảnh/gần trùng lặp bằng cosine similarity >= 0.88 trên CLIP ViT-B-32 (Union-Find -> group_id scene-XXXX), sau đó chia ngẫu nhiên theo cụm (seed=42): 20% cụm vào dev, 80% cụm vào pool (0% trùng cảnh).",
+    "verification_rule": "Khóa danh sách Top-50 (SHA-256) trước khi mở annotations/instances_val2017.json cho pool. Dùng YOLOv8n (imgsz=640, conf>=0.30, NMS iou=0.70) khớp 1-1 tham lam theo độ tin cậy giảm dần với toàn bộ GT person (iscrowd==0) ở ngưỡng IoU >= 0.50.",
+    "k": 50,
+    "target_failure": "Ảnh có ít nhất một người nhỏ (nhãn GT person với iscrowd==0 và chiều cao 0 < h < 32 px trên ảnh gốc) không được ghép khớp với bất kỳ dự đoán nào của YOLOv8n (conf >= 0.30, IoU >= 0.50)."
   }
 }

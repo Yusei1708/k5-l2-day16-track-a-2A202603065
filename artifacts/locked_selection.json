@@ -1,0 +1,1020 @@
+{
+  "locked_at_utc": "2026-11-30T15:17:01Z",
+  "pool_count": 3965,
+  "k": 50,
+  "shortlist_n": 300,
+  "proposed_runtime_sec": 221.67,
+  "baseline_seed": 16,
+  "proposed_seed": null,
+  "baseline_sha256": "0e9ca8e2ff3e7bf9e43496762b3fdcee07e77ec583c2027cdc9ab8523a27ad67",
+  "proposed_sha256": "e39f50bfea4b3edca38263e54a0f7c5c46eabc273d9eef640f388028c4cb4d40",
+  "selection_sha256": "caa9cd80bdef93c5292b1cb9f29cb79c92550d79ecd0ca5187931fcc57059932",
+  "baseline": [
+    {
+      "rank": 1,
+      "sample_id": "coco-val-000000214753"
+    },
+    {
+      "rank": 2,
+      "sample_id": "coco-val-000000280930"
+    },
+    {
+      "rank": 3,
+      "sample_id": "coco-val-000000287649"
+    },
+    {
+      "rank": 4,
+      "sample_id": "coco-val-000000171611"
+    },
+    {
+      "rank": 5,
+      "sample_id": "coco-val-000000247838"
+    },
+    {
+      "rank": 6,
+      "sample_id": "coco-val-000000139872"
+    },
+    {
+      "rank": 7,
+      "sample_id": "coco-val-000000266409"
+    },
+    {
+      "rank": 8,
+      "sample_id": "coco-val-000000002431"
+    },
+    {
+      "rank": 9,
+      "sample_id": "coco-val-000000242946"
+    },
+    {
+      "rank": 10,
+      "sample_id": "coco-val-000000512476"
+    },
+    {
+      "rank": 11,
+      "sample_id": "coco-val-000000393115"
+    },
+    {
+      "rank": 12,
+      "sample_id": "coco-val-000000424642"
+    },
+    {
+      "rank": 13,
+      "sample_id": "coco-val-000000158548"
+    },
+    {
+      "rank": 14,
+      "sample_id": "coco-val-000000147338"
+    },
+    {
+      "rank": 15,
+      "sample_id": "coco-val-000000378139"
+    },
+    {
+      "rank": 16,
+      "sample_id": "coco-val-000000136633"
+    },
+    {
+      "rank": 17,
+      "sample_id": "coco-val-000000006040"
+    },
+    {
+      "rank": 18,
+      "sample_id": "coco-val-000000177539"
+    },
+    {
+      "rank": 19,
+      "sample_id": "coco-val-000000180101"
+    },
+    {
+      "rank": 20,
+      "sample_id": "coco-val-000000486479"
+    },
+    {
+      "rank": 21,
+      "sample_id": "coco-val-000000198960"
+    },
+    {
+      "rank": 22,
+      "sample_id": "coco-val-000000398438"
+    },
+    {
+      "rank": 23,
+      "sample_id": "coco-val-000000085823"
+    },
+    {
+      "rank": 24,
+      "sample_id": "coco-val-000000572303"
+    },
+    {
+      "rank": 25,
+      "sample_id": "coco-val-000000446005"
+    },
+    {
+      "rank": 26,
+      "sample_id": "coco-val-000000360943"
+    },
+    {
+      "rank": 27,
+      "sample_id": "coco-val-000000184338"
+    },
+    {
+      "rank": 28,
+      "sample_id": "coco-val-000000012748"
+    },
+    {
+      "rank": 29,
+      "sample_id": "coco-val-000000471567"
+    },
+    {
+      "rank": 30,
+      "sample_id": "coco-val-000000135604"
+    },
+    {
+      "rank": 31,
+      "sample_id": "coco-val-000000575081"
+    },
+    {
+      "rank": 32,
+      "sample_id": "coco-val-000000361147"
+    },
+    {
+      "rank": 33,
+      "sample_id": "coco-val-000000155341"
+    },
+    {
+      "rank": 34,
+      "sample_id": "coco-val-000000011760"
+    },
+    {
+      "rank": 35,
+      "sample_id": "coco-val-000000535306"
+    },
+    {
+      "rank": 36,
+      "sample_id": "coco-val-000000093965"
+    },
+    {
+      "rank": 37,
+      "sample_id": "coco-val-000000482436"
+    },
+    {
+      "rank": 38,
+      "sample_id": "coco-val-000000363072"
+    },
+    {
+      "rank": 39,
+      "sample_id": "coco-val-000000398810"
+    },
+    {
+      "rank": 40,
+      "sample_id": "coco-val-000000376442"
+    },
+    {
+      "rank": 41,
+      "sample_id": "coco-val-000000015338"
+    },
+    {
+      "rank": 42,
+      "sample_id": "coco-val-000000278006"
+    },
+    {
+      "rank": 43,
+      "sample_id": "coco-val-000000272364"
+    },
+    {
+      "rank": 44,
+      "sample_id": "coco-val-000000358427"
+    },
+    {
+      "rank": 45,
+      "sample_id": "coco-val-000000374369"
+    },
+    {
+      "rank": 46,
+      "sample_id": "coco-val-000000419201"
+    },
+    {
+      "rank": 47,
+      "sample_id": "coco-val-000000177489"
+    },
+    {
+      "rank": 48,
+      "sample_id": "coco-val-000000137727"
+    },
+    {
+      "rank": 49,
+      "sample_id": "coco-val-000000466835"
+    },
+    {
+      "rank": 50,
+      "sample_id": "coco-val-000000184321"
+    }
+  ],
+  "proposed": [
+    {
+      "rank": 1,
+      "sample_id": "coco-val-000000226802",
+      "stage1_score": 10.151335,
+      "stage2_score": 25.20871,
+      "sahi_unmatched_small_count": 39,
+      "sahi_unmatched_small_max_conf": 0.6571
+    },
+    {
+      "rank": 2,
+      "sample_id": "coco-val-000000084031",
+      "stage1_score": 5.342385,
+      "stage2_score": 23.525266,
+      "sahi_unmatched_small_count": 46,
+      "sahi_unmatched_small_max_conf": 0.561
+    },
+    {
+      "rank": 3,
+      "sample_id": "coco-val-000000546823",
+      "stage1_score": 8.664518,
+      "stage2_score": 23.40666,
+      "sahi_unmatched_small_count": 39,
+      "sahi_unmatched_small_max_conf": 0.6839
+    },
+    {
+      "rank": 4,
+      "sample_id": "coco-val-000000254814",
+      "stage1_score": 7.923666,
+      "stage2_score": 22.533647,
+      "sahi_unmatched_small_count": 40,
+      "sahi_unmatched_small_max_conf": 0.5802
+    },
+    {
+      "rank": 5,
+      "sample_id": "coco-val-000000364884",
+      "stage1_score": 9.646153,
+      "stage2_score": 22.357112,
+      "sahi_unmatched_small_count": 35,
+      "sahi_unmatched_small_max_conf": 0.639
+    },
+    {
+      "rank": 6,
+      "sample_id": "coco-val-000000163057",
+      "stage1_score": 12.722654,
+      "stage2_score": 20.766065,
+      "sahi_unmatched_small_count": 24,
+      "sahi_unmatched_small_max_conf": 0.4046
+    },
+    {
+      "rank": 7,
+      "sample_id": "coco-val-000000039405",
+      "stage1_score": 9.913089,
+      "stage2_score": 19.096245,
+      "sahi_unmatched_small_count": 26,
+      "sahi_unmatched_small_max_conf": 0.4049
+    },
+    {
+      "rank": 8,
+      "sample_id": "coco-val-000000012120",
+      "stage1_score": 6.719074,
+      "stage2_score": 19.063964,
+      "sahi_unmatched_small_count": 32,
+      "sahi_unmatched_small_max_conf": 0.6848
+    },
+    {
+      "rank": 9,
+      "sample_id": "coco-val-000000057597",
+      "stage1_score": 9.427095,
+      "stage2_score": 18.177762,
+      "sahi_unmatched_small_count": 26,
+      "sahi_unmatched_small_max_conf": 0.5378
+    },
+    {
+      "rank": 10,
+      "sample_id": "coco-val-000000125572",
+      "stage1_score": 8.592048,
+      "stage2_score": 17.867624,
+      "sahi_unmatched_small_count": 27,
+      "sahi_unmatched_small_max_conf": 0.5815
+    },
+    {
+      "rank": 11,
+      "sample_id": "coco-val-000000207844",
+      "stage1_score": 8.487616,
+      "stage2_score": 17.456797,
+      "sahi_unmatched_small_count": 26,
+      "sahi_unmatched_small_max_conf": 0.6063
+    },
+    {
+      "rank": 12,
+      "sample_id": "coco-val-000000065798",
+      "stage1_score": 6.660559,
+      "stage2_score": 16.997047,
+      "sahi_unmatched_small_count": 28,
+      "sahi_unmatched_small_max_conf": 0.5422
+    },
+    {
+      "rank": 13,
+      "sample_id": "coco-val-000000463542",
+      "stage1_score": 12.177327,
+      "stage2_score": 16.521207,
+      "sahi_unmatched_small_count": 15,
+      "sahi_unmatched_small_max_conf": 0.7184
+    },
+    {
+      "rank": 14,
+      "sample_id": "coco-val-000000148508",
+      "stage1_score": 8.549745,
+      "stage2_score": 16.501271,
+      "sahi_unmatched_small_count": 24,
+      "sahi_unmatched_small_max_conf": 0.6335
+    },
+    {
+      "rank": 15,
+      "sample_id": "coco-val-000000486104",
+      "stage1_score": 5.962528,
+      "stage2_score": 16.409382,
+      "sahi_unmatched_small_count": 28,
+      "sahi_unmatched_small_max_conf": 0.5604
+    },
+    {
+      "rank": 16,
+      "sample_id": "coco-val-000000570756",
+      "stage1_score": 9.168327,
+      "stage2_score": 16.367624,
+      "sahi_unmatched_small_count": 22,
+      "sahi_unmatched_small_max_conf": 0.4328
+    },
+    {
+      "rank": 17,
+      "sample_id": "coco-val-000000190923",
+      "stage1_score": 8.714386,
+      "stage2_score": 16.196268,
+      "sahi_unmatched_small_count": 22,
+      "sahi_unmatched_small_max_conf": 0.66
+    },
+    {
+      "rank": 18,
+      "sample_id": "coco-val-000000524850",
+      "stage1_score": 9.84865,
+      "stage2_score": 16.075028,
+      "sahi_unmatched_small_count": 19,
+      "sahi_unmatched_small_max_conf": 0.6212
+    },
+    {
+      "rank": 19,
+      "sample_id": "coco-val-000000361730",
+      "stage1_score": 10.117567,
+      "stage2_score": 15.324308,
+      "sahi_unmatched_small_count": 17,
+      "sahi_unmatched_small_max_conf": 0.7163
+    },
+    {
+      "rank": 20,
+      "sample_id": "coco-val-000000037689",
+      "stage1_score": 7.824144,
+      "stage2_score": 15.116957,
+      "sahi_unmatched_small_count": 21,
+      "sahi_unmatched_small_max_conf": 0.595
+    },
+    {
+      "rank": 21,
+      "sample_id": "coco-val-000000184324",
+      "stage1_score": 6.890117,
+      "stage2_score": 14.918586,
+      "sahi_unmatched_small_count": 23,
+      "sahi_unmatched_small_max_conf": 0.5521
+    },
+    {
+      "rank": 22,
+      "sample_id": "coco-val-000000284725",
+      "stage1_score": 6.736391,
+      "stage2_score": 14.479278,
+      "sahi_unmatched_small_count": 22,
+      "sahi_unmatched_small_max_conf": 0.5549
+    },
+    {
+      "rank": 23,
+      "sample_id": "coco-val-000000332351",
+      "stage1_score": 11.32031,
+      "stage2_score": 14.301693,
+      "sahi_unmatched_small_count": 11,
+      "sahi_unmatched_small_max_conf": 0.7071
+    },
+    {
+      "rank": 24,
+      "sample_id": "coco-val-000000266892",
+      "stage1_score": 9.269144,
+      "stage2_score": 13.992412,
+      "sahi_unmatched_small_count": 15,
+      "sahi_unmatched_small_max_conf": 0.5512
+    },
+    {
+      "rank": 25,
+      "sample_id": "coco-val-000000406611",
+      "stage1_score": 7.595942,
+      "stage2_score": 13.937681,
+      "sahi_unmatched_small_count": 19,
+      "sahi_unmatched_small_max_conf": 0.3912
+    },
+    {
+      "rank": 26,
+      "sample_id": "coco-val-000000151480",
+      "stage1_score": 6.483701,
+      "stage2_score": 13.817893,
+      "sahi_unmatched_small_count": 21,
+      "sahi_unmatched_small_max_conf": 0.5831
+    },
+    {
+      "rank": 27,
+      "sample_id": "coco-val-000000361919",
+      "stage1_score": 8.356952,
+      "stage2_score": 13.713317,
+      "sahi_unmatched_small_count": 16,
+      "sahi_unmatched_small_max_conf": 0.3946
+    },
+    {
+      "rank": 28,
+      "sample_id": "coco-val-000000060886",
+      "stage1_score": 8.499463,
+      "stage2_score": 13.696582,
+      "sahi_unmatched_small_count": 17,
+      "sahi_unmatched_small_max_conf": 0.6643
+    },
+    {
+      "rank": 29,
+      "sample_id": "coco-val-000000350122",
+      "stage1_score": 7.63262,
+      "stage2_score": 13.631095,
+      "sahi_unmatched_small_count": 18,
+      "sahi_unmatched_small_max_conf": 0.7135
+    },
+    {
+      "rank": 30,
+      "sample_id": "coco-val-000000201418",
+      "stage1_score": 7.609255,
+      "stage2_score": 13.587628,
+      "sahi_unmatched_small_count": 17,
+      "sahi_unmatched_small_max_conf": 0.6935
+    },
+    {
+      "rank": 31,
+      "sample_id": "coco-val-000000274460",
+      "stage1_score": 4.429637,
+      "stage2_score": 13.503729,
+      "sahi_unmatched_small_count": 24,
+      "sahi_unmatched_small_max_conf": 0.6486
+    },
+    {
+      "rank": 32,
+      "sample_id": "coco-val-000000057672",
+      "stage1_score": 5.437994,
+      "stage2_score": 13.188146,
+      "sahi_unmatched_small_count": 21,
+      "sahi_unmatched_small_max_conf": 0.6586
+    },
+    {
+      "rank": 33,
+      "sample_id": "coco-val-000000542127",
+      "stage1_score": 8.997622,
+      "stage2_score": 13.002937,
+      "sahi_unmatched_small_count": 12,
+      "sahi_unmatched_small_max_conf": 0.5313
+    },
+    {
+      "rank": 34,
+      "sample_id": "coco-val-000000356387",
+      "stage1_score": 9.114293,
+      "stage2_score": 12.999545,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.6549
+    },
+    {
+      "rank": 35,
+      "sample_id": "coco-val-000000007511",
+      "stage1_score": 4.747547,
+      "stage2_score": 12.739578,
+      "sahi_unmatched_small_count": 21,
+      "sahi_unmatched_small_max_conf": 0.7428
+    },
+    {
+      "rank": 36,
+      "sample_id": "coco-val-000000432898",
+      "stage1_score": 6.348594,
+      "stage2_score": 12.436128,
+      "sahi_unmatched_small_count": 19,
+      "sahi_unmatched_small_max_conf": 0.7283
+    },
+    {
+      "rank": 37,
+      "sample_id": "coco-val-000000060507",
+      "stage1_score": 7.873405,
+      "stage2_score": 12.304587,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.5863
+    },
+    {
+      "rank": 38,
+      "sample_id": "coco-val-000000138639",
+      "stage1_score": 7.945011,
+      "stage2_score": 12.214691,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.6924
+    },
+    {
+      "rank": 39,
+      "sample_id": "coco-val-000000433515",
+      "stage1_score": 9.784117,
+      "stage2_score": 12.052553,
+      "sahi_unmatched_small_count": 10,
+      "sahi_unmatched_small_max_conf": 0.3114
+    },
+    {
+      "rank": 40,
+      "sample_id": "coco-val-000000190753",
+      "stage1_score": 5.253623,
+      "stage2_score": 11.773261,
+      "sahi_unmatched_small_count": 19,
+      "sahi_unmatched_small_max_conf": 0.7629
+    },
+    {
+      "rank": 41,
+      "sample_id": "coco-val-000000016228",
+      "stage1_score": 7.740844,
+      "stage2_score": 11.582309,
+      "sahi_unmatched_small_count": 13,
+      "sahi_unmatched_small_max_conf": 0.6495
+    },
+    {
+      "rank": 42,
+      "sample_id": "coco-val-000000143572",
+      "stage1_score": 7.155168,
+      "stage2_score": 11.539655,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.5458
+    },
+    {
+      "rank": 43,
+      "sample_id": "coco-val-000000141671",
+      "stage1_score": 6.393914,
+      "stage2_score": 11.49166,
+      "sahi_unmatched_small_count": 15,
+      "sahi_unmatched_small_max_conf": 0.7443
+    },
+    {
+      "rank": 44,
+      "sample_id": "coco-val-000000193245",
+      "stage1_score": 6.798355,
+      "stage2_score": 11.300895,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.5915
+    },
+    {
+      "rank": 45,
+      "sample_id": "coco-val-000000416104",
+      "stage1_score": 6.883392,
+      "stage2_score": 11.263223,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.6989
+    },
+    {
+      "rank": 46,
+      "sample_id": "coco-val-000000057760",
+      "stage1_score": 6.387189,
+      "stage2_score": 11.116719,
+      "sahi_unmatched_small_count": 14,
+      "sahi_unmatched_small_max_conf": 0.6881
+    },
+    {
+      "rank": 47,
+      "sample_id": "coco-val-000000541123",
+      "stage1_score": 4.439589,
+      "stage2_score": 11.107808,
+      "sahi_unmatched_small_count": 18,
+      "sahi_unmatched_small_max_conf": 0.6488
+    },
+    {
+      "rank": 48,
+      "sample_id": "coco-val-000000097988",
+      "stage1_score": 7.171509,
+      "stage2_score": 11.106749,
+      "sahi_unmatched_small_count": 13,
+      "sahi_unmatched_small_max_conf": 0.6198
+    },
+    {
+      "rank": 49,
+      "sample_id": "coco-val-000000181542",
+      "stage1_score": 7.730694,
+      "stage2_score": 11.089481,
+      "sahi_unmatched_small_count": 12,
+      "sahi_unmatched_small_max_conf": 0.5061
+    },
+    {
+      "rank": 50,
+      "sample_id": "coco-val-000000019109",
+      "stage1_score": 6.267661,
+      "stage2_score": 11.076848,
+      "sahi_unmatched_small_count": 15,
+      "sahi_unmatched_small_max_conf": 0.6162
+    }
+  ],
+  "shortlist_reranked_ids": [
+    "coco-val-000000226802",
+    "coco-val-000000084031",
+    "coco-val-000000546823",
+    "coco-val-000000254814",
+    "coco-val-000000364884",
+    "coco-val-000000163057",
+    "coco-val-000000039405",
+    "coco-val-000000012120",
+    "coco-val-000000057597",
+    "coco-val-000000125572",
+    "coco-val-000000207844",
+    "coco-val-000000065798",
+    "coco-val-000000463542",
+    "coco-val-000000148508",
+    "coco-val-000000486104",
+    "coco-val-000000570756",
+    "coco-val-000000190923",
+    "coco-val-000000524850",
+    "coco-val-000000361730",
+    "coco-val-000000037689",
+    "coco-val-000000184324",
+    "coco-val-000000284725",
+    "coco-val-000000332351",
+    "coco-val-000000266892",
+    "coco-val-000000406611",
+    "coco-val-000000151480",
+    "coco-val-000000361919",
+    "coco-val-000000060886",
+    "coco-val-000000350122",
+    "coco-val-000000201418",
+    "coco-val-000000274460",
+    "coco-val-000000057672",
+    "coco-val-000000542127",
+    "coco-val-000000356387",
+    "coco-val-000000007511",
+    "coco-val-000000432898",
+    "coco-val-000000060507",
+    "coco-val-000000138639",
+    "coco-val-000000433515",
+    "coco-val-000000190753",
+    "coco-val-000000016228",
+    "coco-val-000000143572",
+    "coco-val-000000141671",
+    "coco-val-000000193245",
+    "coco-val-000000416104",
+    "coco-val-000000057760",
+    "coco-val-000000541123",
+    "coco-val-000000097988",
+    "coco-val-000000181542",
+    "coco-val-000000019109",
+    "coco-val-000000266981",
+    "coco-val-000000438955",
+    "coco-val-000000289741",
+    "coco-val-000000119641",
+    "coco-val-000000570688",
+    "coco-val-000000367680",
+    "coco-val-000000093717",
+    "coco-val-000000239274",
+    "coco-val-000000099114",
+    "coco-val-000000463522",
+    "coco-val-000000388846",
+    "coco-val-000000471023",
+    "coco-val-000000374545",
+    "coco-val-000000521259",
+    "coco-val-000000100723",
+    "coco-val-000000279927",
+    "coco-val-000000033854",
+    "coco-val-000000312237",
+    "coco-val-000000077460",
+    "coco-val-000000272148",
+    "coco-val-000000098287",
+    "coco-val-000000301135",
+    "coco-val-000000263679",
+    "coco-val-000000036494",
+    "coco-val-000000490936",
+    "coco-val-000000105912",
+    "coco-val-000000210394",
+    "coco-val-000000094751",
+    "coco-val-000000135890",
+    "coco-val-000000173057",
+    "coco-val-000000211674",
+    "coco-val-000000338625",
+    "coco-val-000000130386",
+    "coco-val-000000087038",
+    "coco-val-000000389451",
+    "coco-val-000000044590",
+    "coco-val-000000158548",
+    "coco-val-000000448410",
+    "coco-val-000000278749",
+    "coco-val-000000072795",
+    "coco-val-000000305317",
+    "coco-val-000000439180",
+    "coco-val-000000266768",
+    "coco-val-000000140840",
+    "coco-val-000000377723",
+    "coco-val-000000373353",
+    "coco-val-000000338905",
+    "coco-val-000000463730",
+    "coco-val-000000561958",
+    "coco-val-000000376900",
+    "coco-val-000000306893",
+    "coco-val-000000014439",
+    "coco-val-000000411530",
+    "coco-val-000000188465",
+    "coco-val-000000308587",
+    "coco-val-000000290248",
+    "coco-val-000000520659",
+    "coco-val-000000471789",
+    "coco-val-000000161978",
+    "coco-val-000000304404",
+    "coco-val-000000280710",
+    "coco-val-000000578093",
+    "coco-val-000000414673",
+    "coco-val-000000503855",
+    "coco-val-000000017959",
+    "coco-val-000000166747",
+    "coco-val-000000376625",
+    "coco-val-000000171382",
+    "coco-val-000000156071",
+    "coco-val-000000078565",
+    "coco-val-000000076468",
+    "coco-val-000000350023",
+    "coco-val-000000142238",
+    "coco-val-000000568290",
+    "coco-val-000000581357",
+    "coco-val-000000221754",
+    "coco-val-000000249786",
+    "coco-val-000000492077",
+    "coco-val-000000338219",
+    "coco-val-000000204329",
+    "coco-val-000000187144",
+    "coco-val-000000094157",
+    "coco-val-000000057150",
+    "coco-val-000000165039",
+    "coco-val-000000033221",
+    "coco-val-000000199395",
+    "coco-val-000000026204",
+    "coco-val-000000399205",
+    "coco-val-000000186873",
+    "coco-val-000000231508",
+    "coco-val-000000117492",
+    "coco-val-000000161128",
+    "coco-val-000000476770",
+    "coco-val-000000535608",
+    "coco-val-000000277005",
+    "coco-val-000000191845",
+    "coco-val-000000199236",
+    "coco-val-000000439994",
+    "coco-val-000000439854",
+    "coco-val-000000176037",
+    "coco-val-000000336658",
+    "coco-val-000000074058",
+    "coco-val-000000007281",
+    "coco-val-000000196442",
+    "coco-val-000000246963",
+    "coco-val-000000155341",
+    "coco-val-000000224807",
+    "coco-val-000000320232",
+    "coco-val-000000507667",
+    "coco-val-000000395801",
+    "coco-val-000000294695",
+    "coco-val-000000326248",
+    "coco-val-000000369812",
+    "coco-val-000000507037",
+    "coco-val-000000402615",
+    "coco-val-000000531134",
+    "coco-val-000000309655",
+    "coco-val-000000523957",
+    "coco-val-000000282298",
+    "coco-val-000000303818",
+    "coco-val-000000227399",
+    "coco-val-000000572620",
+    "coco-val-000000282037",
+    "coco-val-000000184611",
+    "coco-val-000000274708",
+    "coco-val-000000163314",
+    "coco-val-000000365521",
+    "coco-val-000000291634",
+    "coco-val-000000273715",
+    "coco-val-000000521141",
+    "coco-val-000000006040",
+    "coco-val-000000084270",
+    "coco-val-000000381971",
+    "coco-val-000000540414",
+    "coco-val-000000005586",
+    "coco-val-000000095862",
+    "coco-val-000000500257",
+    "coco-val-000000462904",
+    "coco-val-000000219271",
+    "coco-val-000000532530",
+    "coco-val-000000134856",
+    "coco-val-000000413689",
+    "coco-val-000000288685",
+    "coco-val-000000145020",
+    "coco-val-000000240023",
+    "coco-val-000000136715",
+    "coco-val-000000229601",
+    "coco-val-000000429109",
+    "coco-val-000000287874",
+    "coco-val-000000511599",
+    "coco-val-000000259597",
+    "coco-val-000000480985",
+    "coco-val-000000012639",
+    "coco-val-000000463199",
+    "coco-val-000000076625",
+    "coco-val-000000563653",
+    "coco-val-000000136633",
+    "coco-val-000000165681",
+    "coco-val-000000410650",
+    "coco-val-000000017627",
+    "coco-val-000000001584",
+    "coco-val-000000018491",
+    "coco-val-000000572462",
+    "coco-val-000000439715",
+    "coco-val-000000421060",
+    "coco-val-000000222559",
+    "coco-val-000000422836",
+    "coco-val-000000227898",
+    "coco-val-000000065288",
+    "coco-val-000000130699",
+    "coco-val-000000142324",
+    "coco-val-000000325031",
+    "coco-val-000000028993",
+    "coco-val-000000401862",
+    "coco-val-000000381639",
+    "coco-val-000000224724",
+    "coco-val-000000159399",
+    "coco-val-000000146667",
+    "coco-val-000000365745",
+    "coco-val-000000411938",
+    "coco-val-000000153011",
+    "coco-val-000000169169",
+    "coco-val-000000377588",
+    "coco-val-000000059635",
+    "coco-val-000000334555",
+    "coco-val-000000574702",
+    "coco-val-000000229948",
+    "coco-val-000000183709",
+    "coco-val-000000232692",
+    "coco-val-000000039484",
+    "coco-val-000000070254",
+    "coco-val-000000549390",
+    "coco-val-000000407868",
+    "coco-val-000000134886",
+    "coco-val-000000059044",
+    "coco-val-000000157767",
+    "coco-val-000000183437",
+    "coco-val-000000169996",
+    "coco-val-000000356424",
+    "coco-val-000000236426",
+    "coco-val-000000450399",
+    "coco-val-000000441553",
+    "coco-val-000000470924",
+    "coco-val-000000562229",
+    "coco-val-000000176799",
+    "coco-val-000000427655",
+    "coco-val-000000507223",
+    "coco-val-000000449432",
+    "coco-val-000000301376",
+    "coco-val-000000258793",
+    "coco-val-000000403122",
+    "coco-val-000000455624",
+    "coco-val-000000166918",
+    "coco-val-000000078748",
+    "coco-val-000000177934",
+    "coco-val-000000549738",
+    "coco-val-000000129945",
+    "coco-val-000000361551",
+    "coco-val-000000212800",
+    "coco-val-000000477288",
+    "coco-val-000000252559",
+    "coco-val-000000393226",
+    "coco-val-000000229659",
+    "coco-val-000000185472",
+    "coco-val-000000217285",
+    "coco-val-000000107226",
+    "coco-val-000000459634",
+    "coco-val-000000238410",
+    "coco-val-000000256868",
+    "coco-val-000000259571",
+    "coco-val-000000446206",
+    "coco-val-000000250137",
+    "coco-val-000000056350",
+    "coco-val-000000193181",
+    "coco-val-000000385190",
+    "coco-val-000000177861",
+    "coco-val-000000225670",
+    "coco-val-000000015517",
+    "coco-val-000000531036",
+    "coco-val-000000495146",
+    "coco-val-000000393093",
+    "coco-val-000000256775",
+    "coco-val-000000203389",
+    "coco-val-000000052412",
+    "coco-val-000000067616",
+    "coco-val-000000008211",
+    "coco-val-000000516804",
+    "coco-val-000000063740",
+    "coco-val-000000278705",
+    "coco-val-000000269942"
+  ],
+  "stage1_top_ids": [
+    "coco-val-000000163057",
+    "coco-val-000000463542",
+    "coco-val-000000332351",
+    "coco-val-000000119641",
+    "coco-val-000000226802",
+    "coco-val-000000361730",
+    "coco-val-000000039405",
+    "coco-val-000000524850",
+    "coco-val-000000433515",
+    "coco-val-000000364884",
+    "coco-val-000000057597",
+    "coco-val-000000266892",
+    "coco-val-000000570756",
+    "coco-val-000000356387",
+    "coco-val-000000542127",
+    "coco-val-000000190923",
+    "coco-val-000000546823",
+    "coco-val-000000125572",
+    "coco-val-000000148508",
+    "coco-val-000000060886",
+    "coco-val-000000207844",
+    "coco-val-000000361919",
+    "coco-val-000000266981",
+    "coco-val-000000138639",
+    "coco-val-000000254814",
+    "coco-val-000000060507",
+    "coco-val-000000037689",
+    "coco-val-000000016228",
+    "coco-val-000000181542",
+    "coco-val-000000350122",
+    "coco-val-000000201418",
+    "coco-val-000000406611",
+    "coco-val-000000289741",
+    "coco-val-000000033854",
+    "coco-val-000000471789",
+    "coco-val-000000097988",
+    "coco-val-000000143572",
+    "coco-val-000000290248",
+    "coco-val-000000210394",
+    "coco-val-000000105912",
+    "coco-val-000000184324",
+    "coco-val-000000416104",
+    "coco-val-000000306893",
+    "coco-val-000000388846",
+    "coco-val-000000186873",
+    "coco-val-000000193245",
+    "coco-val-000000492077",
+    "coco-val-000000338219",
+    "coco-val-000000171382",
+    "coco-val-000000367680",
+    "coco-val-000000284725",
+    "coco-val-000000570688",
+    "coco-val-000000012120",
+    "coco-val-000000065798",
+    "coco-val-000000163314",
+    "coco-val-000000572620",
+    "coco-val-000000305317",
+    "coco-val-000000151480",
+    "coco-val-000000531134",
+    "coco-val-000000272148",
+    "coco-val-000000374545",
+    "coco-val-000000507667",
+    "coco-val-000000141671",
+    "coco-val-000000057760",
+    "coco-val-000000094157",
+    "coco-val-000000432898",
+    "coco-val-000000099114",
+    "coco-val-000000019109",
+    "coco-val-000000199236",
+    "coco-val-000000463730",
+    "coco-val-000000246963",
+    "coco-val-000000303818",
+    "coco-val-000000414673",
+    "coco-val-000000581357",
+    "coco-val-000000227399",
+    "coco-val-000000072795",
+    "coco-val-000000221754",
+    "coco-val-000000486104",
+    "coco-val-000000312237",
+    "coco-val-000000399205",
+    "coco-val-000000389451",
+    "coco-val-000000395801",
+    "coco-val-000000239274",
+    "coco-val-000000291634",
+    "coco-val-000000093717",
+    "coco-val-000000301135",
+    "coco-val-000000278749",
+    "coco-val-000000439715",
+    "coco-val-000000130386",
+    "coco-val-000000095862",
+    "coco-val-000000411530",
+    "coco-val-000000263679",
+    "coco-val-000000439994",
+    "coco-val-000000490936",
+    "coco-val-000000365521",
+    "coco-val-000000523957",
+    "coco-val-000000532530",
+    "coco-val-000000057672",
+    "coco-val-000000199395",
+    "coco-val-000000376625"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "dev_total": 1035,
+  "dev_positives": 133,
+  "dev_prevalence": 0.1285024154589372,
+  "methods": {
+    "A0_random_expected": {
+      "oof_precision_at_50": 0.1285024154589372,
+      "fold_mean_precision_at_12": 0.1285024154589372,
+      "fold_mean_precision_at_20": 0.1285024154589372,
+      "oof_pr_auc": 0.1285024154589372,
+      "oof_roc_auc": 0.5
+    },
+    "A1_clip_only": {
+      "oof_precision_at_50": 0.62,
+      "fold_mean_precision_at_12": 0.6333333333333333,
+      "fold_mean_precision_at_20": 0.5700000000000001,
+      "oof_pr_auc": 0.4837894332011682,
+      "oof_roc_auc": 0.8675541403397629
+    },
+    "A2_subthreshold_only": {
+      "oof_precision_at_50": 0.8,
+      "fold_mean_precision_at_12": 0.7499999999999999,
+      "fold_mean_precision_at_20": 0.6599999999999999,
+      "oof_pr_auc": 0.6646673085011837,
+      "oof_roc_auc": 0.9121667805878332
+    },
+    "A3_stage1_combined": {
+      "oof_precision_at_50": 0.86,
+      "fold_mean_precision_at_12": 0.8333333333333333,
+      "fold_mean_precision_at_20": 0.74,
+      "oof_pr_auc": 0.688529807230033,
+      "oof_roc_auc": 0.9211359885300835
+    },
+    "A4_two_stage_hybrid": {
+      "oof_precision_at_50": 0.9,
+      "fold_mean_precision_at_12": 0.8666666666666668,
+      "fold_mean_precision_at_20": 0.78,
+      "oof_pr_auc": 0.7554730226394458,
+      "oof_roc_auc": 0.9261123985129118
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "pool_total": 3965,
+  "pool_positives": 496,
+  "pool_prevalence": 0.125095,
+  "k": 50,
+  "baseline": {
+    "hits": 8,
+    "rate": 0.16,
+    "wilson_ci95": [
+      0.083374,
+      0.285142
+    ]
+  },
+  "proposed": {
+    "hits": 43,
+    "rate": 0.86,
+    "wilson_ci95": [
+      0.738138,
+      0.930492
+    ]
+  },
+  "diff_pp": 70.0,
+  "fisher_p_value": 1.1170857144087871e-12,
+  "fp_error_breakdown": {
+    "near_boundary_height (>=32px)": 2,
+    "low_iou_or_already_matched_gt": 3,
+    "sahi_false_alarm_or_missing_gt": 2
+  },
+  "visualized_cases": [
+    {
+      "kind": "TP",
+      "rank": 8,
+      "sample_id": "coco-val-000000012120",
+      "file": "evidence/figures/tp_01_coco-val-000000012120.png",
+      "license": "CC-BY-2.0"
+    },
+    {
+      "kind": "TP",
+      "rank": 12,
+      "sample_id": "coco-val-000000065798",
+      "file": "evidence/figures/tp_02_coco-val-000000065798.png",
+      "license": "CC-BY-2.0"
+    },
+    {
+      "kind": "TP",
+      "rank": 16,
+      "sample_id": "coco-val-000000570756",
+      "file": "evidence/figures/tp_03_coco-val-000000570756.png",
+      "license": "CC-BY-2.0"
+    },
+    {
+      "kind": "FP",
+      "rank": 26,
+      "sample_id": "coco-val-000000151480",
+      "error_mode": "low_iou_or_already_matched_gt",
+      "file": "evidence/figures/fp_01_coco-val-000000151480.png",
+      "license": "CC-BY-2.0"
+    },
+    {
+      "kind": "FP",
+      "rank": 31,
+      "sample_id": "coco-val-000000274460",
+      "error_mode": "sahi_false_alarm_or_missing_gt",
+      "file": "evidence/figures/fp_02_coco-val-000000274460.png",
+      "license": "CC-BY-2.0"
+    },
+    {
+      "kind": "FP",
+      "rank": 6,
+      "sample_id": "coco-val-000000163057",
+      "error_mode": "near_boundary_height (>=32px)",
+      "file": "evidence/figures/fp_03_coco-val-000000163057.png",
+      "license": "CC-BY-NC-SA-2.0"
+    }
+  ]
+}
