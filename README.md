@@ -3,6 +3,7 @@
 Tìm thêm ảnh chứa người nhỏ mà mô hình phát hiện người (`YOLOv8n`) đã bỏ sót trên kho ảnh giả lập chưa gán nhãn (`pool`), so sánh hiệu quả với chọn ngẫu nhiên (`baseline`), kiểm soát chặt chẽ rò rỉ nhãn theo cụm cảnh và tuân thủ bản quyền từng ảnh.
 
 - **Mã nhóm (`group_id`):** `2A202603065`
+- **Thành viên nhóm (2 thành viên):** Đặng Hoàng Gia (`2A202603065` — Trưởng nhóm), Vũ Văn Thắng (`2A202603239`)
 - **Trạng thái bài nộp:** `completed` (xem cấu hình đầy đủ tại [`submission.json`](submission.json))
 - **Notebook tái lập trên Colab / Kaggle:** [`notebooks/day16_track_a_colab_kaggle.ipynb`](notebooks/day16_track_a_colab_kaggle.ipynb) ([![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yusei1708/k5-l2-day16-track-a-2A202603065/blob/main/notebooks/day16_track_a_colab_kaggle.ipynb))
 - **Bảng minh chứng:** [`data_manifest.csv`](data_manifest.csv) (5.000 dòng), [`evidence/selected.csv`](evidence/selected.csv) (100 dòng: 50 `baseline` + 50 `proposed`), [`artifacts/locked_selection.json`](artifacts/locked_selection.json) (khóa SHA-256).
@@ -176,12 +177,11 @@ Trong 50 ảnh Top-50 của `proposed`, có **7 ca `verified = false`** (`14,0%`
 ### Demo và đóng góp
 
 #### 1. Đóng góp của nhóm (`2A202603065`)
-*(Cập nhật tên từng thành viên cụ thể tại bảng dưới nếu nhóm có nhiều thành viên trước khi nộp chính thức).*
 
 | Thành viên / Vai trò | Công việc đã thực hiện | Minh chứng chính |
 | --- | --- | --- |
-| Thành viên 1 (`2A202603065`) | Thiết kế pipeline 2 tầng (`CLIP + Sub-threshold -> SAHI 2×2`), chống rò rỉ theo cụm cảnh `scene-XXXX`, chạy thực nghiệm & Bonus trên GPU/Colab | [`src/01_prepare_data.py`](src/01_prepare_data.py) → [`src/03_select_and_lock.py`](src/03_select_and_lock.py), [`notebooks/day16_track_a_colab_kaggle.ipynb`](notebooks/day16_track_a_colab_kaggle.ipynb) |
-| Thành viên 2 (`Nhom-2A202603065`) | Kiểm quyền 5.000 ảnh COCO/Flickr (`share_allowed`), khóa danh sách SHA-256, xác minh mù, trực quan hóa 6 ca TP/FP và viết báo cáo + bộ kiểm chứng 10 tiêu chí | [`data_manifest.csv`](data_manifest.csv), [`evidence/selected.csv`](evidence/selected.csv), [`src/04_verify_and_visualize.py`](src/04_verify_and_visualize.py), [`src/05_validate_submission.py`](src/05_validate_submission.py) |
+| **Đặng Hoàng Gia** (`2A202603065` — Trưởng nhóm) | Thiết kế pipeline 2 tầng (`CLIP + Sub-threshold -> SAHI 2×2`), chống rò rỉ theo cụm cảnh `scene-XXXX`, chạy thực nghiệm & Bonus trên Colab/Kaggle/Python | [`src/01_prepare_data.py`](src/01_prepare_data.py) → [`src/03_select_and_lock.py`](src/03_select_and_lock.py), [`notebooks/day16_track_a_colab_kaggle.ipynb`](notebooks/day16_track_a_colab_kaggle.ipynb) |
+| **Vũ Văn Thắng** (`2A202603239`) | Kiểm quyền 5.000 ảnh COCO/Flickr (`share_allowed`), khóa danh sách SHA-256, xác minh mù, trực quan hóa 6 ca TP/FP và viết báo cáo + bộ kiểm chứng 10 tiêu chí | [`data_manifest.csv`](data_manifest.csv), [`evidence/selected.csv`](evidence/selected.csv), [`src/04_verify_and_visualize.py`](src/04_verify_and_visualize.py), [`src/05_validate_submission.py`](src/05_validate_submission.py) |
 
 #### 2. Quy trình Demo khi chấm bài (~1 phút)
 1. Chạy `python3 src/demo_reproduce.py --verify-lock-only` để chứng minh chữ ký khóa SHA-256 của `baseline` và `proposed` khớp nguyên vẹn với `evidence/selected.csv`, in bảng kết quả `8/50 (16,0%)` vs `43/50 (86,0%)` (`+70,0 pp`, $p = 1,12 \times 10^{-12}$).
